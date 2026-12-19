@@ -63,6 +63,8 @@ We think this honesty is the product. Brain–machine interfaces will be trusted
 
 ## Architecture
 
+![Evidence before action — EEG prepare, EMG confirm, IMU permit](assets/evidence-loop.gif)
+
 ```text
   EEG / EMG signals
         │
